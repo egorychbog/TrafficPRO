@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Тарифы — ТрафикПРО</title>
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="font-comfortaa bg-[#F8FFE5] text-gray-800">
+
+<header class="bg-[#06D6A0] p-4">
+  <nav class="max-w-7xl mx-auto flex justify-between items-center text-white">
+    <span class="text-xl font-bold">ТрафикПРО</span>
+    <a href="../index.html" class="hover:underline">На главную</a>
+  </nav>
+</header>
+
+<main class="max-w-5xl mx-auto p-6">
+
+  <h1 class="text-3xl font-bold mb-8">Выбор тарифа</h1>
+
+  <div class="grid md:grid-cols-3 gap-6 mb-10">
+
+    <label class="border rounded-lg p-6 cursor-pointer hover:shadow-lg transition">
+      <input type="radio" name="tariff" value="1000" class="hidden" checked>
+      <h2 class="text-xl font-bold mb-2">Старт</h2>
+      <p class="mb-4">Подходит для малого бизнеса</p>
+      <span class="text-2xl font-bold text-[#1B9AAA]">1 000 ₽ / мес</span>
+    </label>
+
+    <label class="border rounded-lg p-6 cursor-pointer hover:shadow-lg transition">
+      <input type="radio" name="tariff" value="3000" class="hidden">
+      <h2 class="text-xl font-bold mb-2">ПРО</h2>
+      <p class="mb-4">Для стабильного потока клиентов</p>
+      <span class="text-2xl font-bold text-[#1B9AAA]">3 000 ₽ / мес</span>
+    </label>
+
+    <label class="border rounded-lg p-6 cursor-pointer hover:shadow-lg transition">
+      <input type="radio" name="tariff" value="6000" class="hidden">
+      <h2 class="text-xl font-bold mb-2">Бизнес</h2>
+      <p class="mb-4">Максимальный рост и масштабирование</p>
+      <span class="text-2xl font-bold text-[#1B9AAA]">6 000 ₽ / мес</span>
+    </label>
+
+  </div>
+
+  <div class="flex flex-col md:flex-row items-center justify-between gap-6 border-t pt-6">
+
+    <div class="flex items-center gap-4">
+      <span class="font-semibold">Срок:</span>
+      <select id="months"
+              class="border rounded px-4 py-2"
+              onchange="updateTotal()">
+        <option value="1">1 месяц</option>
+        <option value="3">3 месяца</option>
+        <option value="6">6 месяцев</option>
+        <option value="12">12 месяцев</option>
+      </select>
+    </div>
+
+    <div class="text-2xl font-bold">
+      Итого: <span id="total">1 000</span> ₽
+    </div>
+
+  </div>
+
+  <button onclick="checkout()"
+          class="mt-8 bg-[#06D6A0] text-white px-8 py-4 rounded-lg text-lg
+                 transition hover:scale-105">
+    Перейти к оплате
+  </button>
+
+</main>
+
+<footer class="bg-[#1B9AAA] text-white text-center p-4 text-sm">
+  © ТрафикПРО, 2026
+</footer>
+
+<script src="../index.js"></script>
+</body>
+</html>

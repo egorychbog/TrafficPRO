@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>ТрафикПРО — эффективный рекламный трафик</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        fontFamily: {
+          comfortaa: ['Comfortaa', 'sans-serif']
+        },
+        extend: {
+          animation: {
+            fadeIn: 'fadeIn 1s ease-out'
+          },
+          keyframes: {
+            fadeIn: {
+              '0%': { opacity: '0', transform: 'translateY(20px)' },
+              '100%': { opacity: '1', transform: 'translateY(0)' }
+            }
+          }
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="font-comfortaa bg-[#F8FFE5] text-gray-800">
+
+<header class="bg-[#06D6A0] p-4">
+  <nav class="max-w-7xl mx-auto flex justify-between items-center">
+    <span class="text-xl font-bold text-white">ТрафикПРО</span>
+    <div class="space-x-6">
+      <a href="pages/cart.html" class="text-white hover:underline">Тарифы</a>
+      <a href="pages/login.html" class="text-white hover:underline">Войти</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+  <section class="py-16 animate-fadeIn">
+    <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-10 items-center">
+
+      <article>
+        <h1 class="text-4xl font-bold mb-4 leading-tight">
+          Привлекайте клиентов.<br>
+          Масштабируйте продажи.
+        </h1>
+
+        <p class="mb-6 text-lg">
+          ТрафикПРО — сервис управления рекламным трафиком для бизнеса,
+          который хочет стабильно получать заявки и продажи.
+        </p>
+
+        <div class="space-x-4">
+          <a href="pages/cart.html"
+             class="bg-[#1B9AAA] text-white px-6 py-3 rounded
+                    transition-all duration-300
+                    hover:scale-105 hover:opacity-90">
+            Выбрать тариф
+          </a>
+
+          <a href="pages/register.html"
+             class="bg-[#06D6A0] text-white px-6 py-3 rounded
+                    transition-all duration-300
+                    hover:bg-[#1B9AAA] hover:scale-105">
+            Начать работу
+          </a>
+        </div>
+      </article>
+
+      <div class="w-full max-w-md mx-auto md:mx-0">
+        <img
+          src="images/svinya.png"
+          alt="Иллюстрация рекламного сервиса"
+          class="w-full h-auto object-contain
+                 rounded-xl shadow-md
+                 transition-transform duration-300
+                 hover:scale-105"
+        >
+      </div>
+
+    </div>
+  </section>
+
+  <section class="bg-[#06D6A0] py-16 text-white">
+    <div class="max-w-7xl mx-auto px-4 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+      <article class="p-6 bg-white/10 rounded
+                      transition-all duration-300
+                      hover:-translate-y-2 hover:shadow-lg">
+        <h3 class="font-bold mb-2 text-lg">Привлечение клиентов</h3>
+        <p>Настраиваем рекламный трафик под цели вашего бизнеса.</p>
+      </article>
+
+      <article class="p-6 bg-white/10 rounded
+                      transition-all duration-300
+                      hover:-translate-y-2 hover:shadow-lg">
+        <h3 class="font-bold mb-2 text-lg">Повторные продажи</h3>
+        <p>Возвращаем клиентов и увеличиваем LTV.</p>
+      </article>
+
+      <article class="p-6 bg-white/10 rounded
+                      transition-all duration-300
+                      hover:-translate-y-2 hover:shadow-lg">
+        <h3 class="font-bold mb-2 text-lg">Рост бизнеса</h3>
+        <p>Подходит для услуг, интернет-магазинов и брендов.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="py-16">
+    <div class="max-w-7xl mx-auto px-4">
+      <h2 class="text-2xl font-bold mb-6">Как мы работаем</h2>
+      <ol class="list-decimal pl-6 space-y-3 text-lg">
+        <li>Регистрация и выбор тарифа</li>
+        <li>Настройка рекламных кампаний</li>
+        <li>Запуск и оптимизация трафика</li>
+        <li>Получение заявок и продаж</li>
+      </ol>
+    </div>
+  </section>
+
+</main>
+
+<footer class="bg-[#1B9AAA] text-white p-6 text-center text-sm">
+  © ТрафикПРО, 2026. Все права защищены.
+</footer>
+
+</body>
+</html>

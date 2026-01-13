@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Регистрация — ТрафикПРО</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Comfortaa&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="font-comfortaa bg-[#F8FFE5]">
+
+<main class="min-h-screen flex items-center justify-center">
+  <form class="bg-white p-6 rounded shadow w-full max-w-md animate-fadeIn"
+        onsubmit="register(event)">
+
+    <h1 class="text-2xl font-bold mb-4">Регистрация</h1>
+
+    <input placeholder="Имя"
+           class="w-full border p-2 mb-2 focus:ring-2 focus:ring-[#1B9AAA]"
+           required>
+
+    <input type="email"
+           placeholder="Email"
+           class="w-full border p-2 mb-2 focus:ring-2 focus:ring-[#1B9AAA]"
+           required>
+
+    <input type="password"
+           placeholder="Пароль"
+           class="w-full border p-2 mb-2 focus:ring-2 focus:ring-[#1B9AAA]"
+           required>
+
+    <input type="password"
+           placeholder="Повтор пароля"
+           class="w-full border p-2 mb-4 focus:ring-2 focus:ring-[#1B9AAA]"
+           required>
+
+    <button class="w-full bg-[#1B9AAA] text-white py-2 rounded
+                   transition-all hover:opacity-90">
+      Зарегистрироваться
+    </button>
+  </form>
+</main>
+
+<script src="../index.js"></script>
+</body>
+</html>
